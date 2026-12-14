@@ -1,24 +1,24 @@
 class Satisfy < Formula
   desc "Simple ultra lightweight dependency manager."
   homepage "https://github.com/smarty/satisfy"
-  version "v0.15.0"
+  version "v2.0.2"
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/smarty/satisfy/releases/download/#{version}/satisfy_darwin-arm64.tar.gz"
-      sha256 "4d050175d643a8a42b63105d3ce537b76c7825131b6c3cb73d34941c11323be2"
+      sha256 "ae3338950b6aa2a33346d88e3549f5bccd6a18699f9efb3e84377983914dc141"
     else
       url "https://github.com/smarty/satisfy/releases/download/#{version}/satisfy_darwin-amd64.tar.gz"
-      sha256 "95f4254fb99b01f62a6af34c2078b46bddd81ba2eed873723f53a113a95cd177"
+      sha256 "5f4aad833b6ad2a1a2b986bb8332e86a649356197a3bfe21bc3f3b1da5bda8fe"
     end
   else
     url "https://github.com/smarty/satisfy/releases/download/#{version}/satisfy_linux-amd64.tar.gz"
-    sha256 "222f6b63f035c2f65aba1ce07cf4e9a30507fb20e626f92052ded403b34aa47f"
+    sha256 "522b40630a4a72c2c9640e19a3a66f56cb3ce5458734879fd137b00c18668ce9"
   end
 
   # to compute sha256 on m(1) mac:
-  # curl -sL "https://github.com/smarty/satisfy/releases/download/v0.15.0/satisfy_darwin-arm64.tar.gz" | sha256sum
+  # curl -sL "https://github.com/smarty/satisfy/releases/download/v2.0.2/satisfy_darwin-arm64.tar.gz" | sha256sum
   # to compute sha256 on intel mac:
-  # curl -sL "https://github.com/smarty/satisfy/releases/download/v0.15.0/satisfy_darwin-amd64.tar.gz" | sha256sum
+  # curl -sL "https://github.com/smarty/satisfy/releases/download/v2.0.2/satisfy_darwin-amd64.tar.gz" | sha256sum
   def install
     bin.install "satisfy"
   end
